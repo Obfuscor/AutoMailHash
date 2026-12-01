@@ -1,0 +1,28 @@
+{
+  "name": "automailhash",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Automatic attachment checksums for Thunderbird with per-message algorithm selection",
+  "license": "GPL-2.0-only",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --test && node scripts/build.mjs",
+    "test:thunderbird": "node scripts/verify-thunderbird.mjs",
+    "audit:publication": "node scripts/audit-publication.mjs",
+    "release:prepare": "node scripts/prepare-release.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.3",
+    "jsdom": "31.0.1"
+  }
+}

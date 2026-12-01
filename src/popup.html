@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="popup.css"><title>AutoMailHash</title></head>
+<body>
+  <header><img src="icon.svg" width="28" height="28" alt=""><h1>AutoMailHash</h1></header>
+  <label class="toggle"><input id="enabled" type="checkbox" checked> <span>Добавлять контрольные суммы в это письмо</span></label>
+  <label class="algorithm" for="algorithm">Алгоритм контрольной суммы</label>
+  <select id="algorithm" aria-describedby="scope"></select>
+  <p id="scope" class="hint">Настройки действуют только для этого открытого письма.</p>
+  <p id="summary" role="status">Проверяем вложения…</p>
+  <ul id="errors"></ul>
+  <p class="hint">Суммы рассчитываются на вашем компьютере. Блок автоматически появляется в конце письма после подписи.</p>
+  <button id="retry" type="button">Пересчитать суммы</button>
+  <script src="popup.js"></script>
+</body></html>

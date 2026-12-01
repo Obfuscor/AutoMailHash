@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "AutoMailHash",
+  "version": "0.2.1",
+  "description": "Автоматически добавляет контрольные суммы вложений в конец письма после подписи.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "automailhash@automailhash.local",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": ["compose"],
+  "background": { "scripts": ["background.js"] },
+  "compose_action": {
+    "default_label": "AutoMailHash",
+    "default_title": "AutoMailHash — контрольные суммы вложений",
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": { "32": "icon.svg", "64": "icon.svg" }
+}
